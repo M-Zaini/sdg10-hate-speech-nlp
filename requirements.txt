@@ -1,0 +1,5 @@
+streamlit
+scikit-learn==YOUR_NUMBER
+joblib
+pandas
+numpys
